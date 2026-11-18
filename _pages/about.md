@@ -272,6 +272,7 @@ Featured Talks
 
 Media Coverage
 ======
+* Podcast interview for [Cyber.HAK.Cast](https://www.cybrsecmedia.com/free-to-dream-with-marcus-botacin/)
 * Podcast interview for [Hou.Sec.Cast](https://www.buzzsprout.com/2215185/episodes/17069681)
 * My work being discussed at the [Segurança Legal](https://www.segurancalegal.com/2019/08/episodio-210-resumo-de-noticias/) (In Portuguese) Also [HERE](https://www.youtube.com/watch?v=_XuXkYh5_z8)
 
