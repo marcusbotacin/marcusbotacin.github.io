@@ -217,8 +217,9 @@ Graduation Committees (At TAMU): 4
 * Member: Ekansh Bhatnagar - ECE MSc - Fall/2025
 * Member: Md Imanul Huq - CSE PhD Qual - Spring/2026
 
-Graduation Committees (External): 6
+Graduation Committees (External): 7
 ======
+* Member: Sidnei Barbieri - PhD - Aeronautics Institute of Technology (ITA/Brazil) - 2026
 * Member: Member: Agney Roth - MsC - Aeronautics Institute of Technology (ITA/Brazil) - 2026
 * Member: Rafael Oliveira da Rocha - PhD - University of Torino (UNITO/Italy)/Aeronautics Institute of Technology (ITA/Brazil) - 2026
 * External Reviewer: Nicola Bottura - PhD - Sapienza University of Rome - 2025
